@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pemesanan Tiket</string>
+    <string name="tambah_tiket">Tambah Tiket</string>
+    <string name="nama_pemesan">Nama Pemesan</string>
+    <string name="jenis_tiket">Jenis Tiket</string>
+    <string name="jumlah_tiket">Jumlah Tiket</string>
+    <string name="tanggal_keberangkatan">Tanggal Keberangkatan</string>
+    <string name="harga">Harga</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="edit">Edit</string>
+    <string name="hapus">Hapus</string>
+    <string name="detail_tiket">Detail Tiket</string>
+    <string name="daftar_tiket">Daftar Tiket</string>
+    <string name="belum_ada_data">Belum ada data tiket</string>
+</resources>
